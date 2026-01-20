@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget { background-color: #FADADD; /* fondo rosa pastel */ }</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>160</y>
+      <width>91</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #E75480;              /* texto rosa fuerte */
+    background-color: #FADADD;   /* fondo rosa pastel */
+    font-size: 16px;             /* tamaño de letra */
+    font-weight: bold;           /* negrita */
+    border: 2px solid #F8BBD0;   /* borde rosa claro */
+    border-radius: 8px;
+    padding: 6px;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>USUARIO</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>210</x>
+      <y>230</y>
+      <width>131</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #E75480;              /* texto rosa fuerte */
+    background-color: #FADADD;   /* fondo rosa pastel */
+    font-size: 16px;             /* tamaño de letra */
+    font-weight: bold;           /* negrita */
+    border: 2px solid #F8BBD0;   /* borde rosa claro */
+    border-radius: 8px;
+    padding: 6px;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>CONTRASEÑA</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="contrasenia">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>220</y>
+      <width>251</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit { background-color: #FFFFFF; /* fondo blanco */ border: 2px solid #F8BBD0; /* borde rosa claro */ border-radius: 5px; padding: 5px; color: #333333; /* texto gris oscuro */ }</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>320</y>
+      <width>131</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton { background-color: #E75480; /* rosa más fuerte */ color: white; /* texto blanco */ border-radius: 8px; padding: 8px; font-weight: bold; } QPushButton:hover { background-color: #FF6F91; /* tono más vivo al pasar el mouse */ }</string>
+    </property>
+    <property name="text">
+     <string>INGRESAR</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="usuario">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>160</y>
+      <width>251</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit { background-color: #FFFFFF; /* fondo blanco */ border: 2px solid #F8BBD0; /* borde rosa claro */ border-radius: 5px; padding: 5px; color: #333333; /* texto gris oscuro */ }</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
